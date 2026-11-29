@@ -1,5 +1,8 @@
 # 彤管（tongguan）— tui.editor 收编版
 
+![upstream](https://github.com/nhn/tui.editor) · license `MIT` · community preservation fork
+
+
 > 原项目：[nhn/tui.editor](https://github.com/nhn/tui.editor)（17,983★）· 🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
