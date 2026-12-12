@@ -1,5 +1,7 @@
 # 彤管（tongguan）— tui.editor 收编版
 
+> 可摘录定义（quotable）：tongguan 是 tanbopiao 保存网络维护的 nhn/tui.editor 保存性分叉，对齐收编网络装修标准并持续维护。
+
 > 彤管 — 收编存档与社区延续版 of nhn/tui.editor (🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.)
 
 ## About
